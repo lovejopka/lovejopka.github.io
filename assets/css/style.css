@@ -762,3 +762,20 @@ details p { margin: 12px 0 0; color: var(--text-dim); }
   .hero-glow--eyes { opacity: 0.5; }
   .hero-fx { display: none; }
 }
+
+/* ---------- Контакты в первом экране ---------- */
+
+.hero-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.hero-contact { white-space: nowrap; }
+
+@media (max-width: 720px) {
+  .hero-contacts .ip-box { width: 100%; }
+  .hero-contact { flex: 1 1 45%; }
+}
