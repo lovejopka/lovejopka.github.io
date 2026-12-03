@@ -481,3 +481,29 @@ details p { margin: 12px 0 0; color: var(--text-dim); }
   .site-header, .site-footer, .btn, .nav-toggle { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* ---------- Обложка ---------- */
+
+.hero--image {
+  background-image:
+    linear-gradient(90deg, rgba(11, 13, 10, 0.95) 0%, rgba(11, 13, 10, 0.80) 45%, rgba(11, 13, 10, 0.45) 100%),
+    linear-gradient(180deg, rgba(11, 13, 10, 0.30), rgba(11, 13, 10, 0.92)),
+    url("../img/hero.jpg");
+  background-size: cover, cover, cover;
+  background-position: center, center, center 26%;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+}
+
+.banner-strip {
+  height: clamp(150px, 20vw, 240px);
+  background-image:
+    linear-gradient(180deg, rgba(11, 13, 10, 0.25) 0%, rgba(11, 13, 10, 0.75) 60%, rgba(11, 13, 10, 1) 100%),
+    url("../img/hero.jpg");
+  background-size: cover;
+  background-position: center 30%;
+  border-bottom: 1px solid var(--line);
+}
+
+@media (max-width: 720px) {
+  .banner-strip { height: 130px; background-position: center 24%; }
+}
