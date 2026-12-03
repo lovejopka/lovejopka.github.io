@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как зайти — Its Your STALKER PvE</title>
+<meta name="description" content="Инструкция по подключению к серверу Its Your STALKER PvE: лаунчер, моды, адрес сервера и типичные ошибки входа.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0f0c'/%3E%3Cpath d='M6 22 L16 6 L26 22 Z' fill='none' stroke='%23d9a441' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">▲</span>
+      <span class="brand-text">
+        <strong>ITS YOUR STALKER</strong>
+        <small>PvE · Зона отчуждения</small>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Меню" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="join.html" class="is-active">Как зайти</a>
+      <a href="mods.html">Моды</a>
+      <a href="systems.html">Механики</a>
+      <a href="rules.html">Правила</a>
+      <a href="faq.html">Вопросы</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Подключение</p>
+      <h1 class="section-title">Как зайти на сервер</h1>
+      <p class="section-text">
+        Четыре шага: установить моды, найти сервер в браузере, дождаться загрузки, выбрать персонажа.
+        Первый вход занимает время — модов много.
+      </p>
+
+      <div class="ip-box" style="margin-bottom: 34px;">
+        <span class="ip-label">Адрес сервера</span>
+        <code id="server-ip">УКАЖИТЕ_IP:2302</code>
+        <button class="btn btn-small" data-copy="#server-ip">Копировать</button>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <h3>Установите DayZ и лаунчер</h3>
+          <p>Нужна лицензионная DayZ в Steam. Для подключения удобнее всего официальный лаунчер
+          DayZ или любой менеджер модов, который умеет подключать коллекции Workshop.</p>
+        </li>
+        <li>
+          <h3>Подпишитесь на моды</h3>
+          <p>Полный список — на странице <a href="mods.html">Моды</a>. Подписка идёт через Steam Workshop;
+          дождитесь окончания загрузки, иначе сервер откажет во входе.</p>
+        </li>
+        <li>
+          <h3>Найдите сервер</h3>
+          <p>В браузере серверов введите название <strong>Its Your STALKER PvE</strong> либо добавьте адрес
+          вручную. Пароля на вход нет.</p>
+        </li>
+        <li>
+          <h3>Загрузитесь и создайте персонажа</h3>
+          <p>Первая загрузка может занять несколько минут: сервер грузит карту и моды.
+          Если соединение оборвалось — попробуйте снова, это нормально при первом входе.</p>
+        </li>
+      </ol>
+
+      <div class="note">
+        <strong>Важно:</strong> подписка на моды должна совпадать с серверной. Если вы видите ошибку
+        о нехватке мода — значит какой-то пак не догрузился. Проверьте Workshop и войдите снова.
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <h2 class="section-title">Типичные ошибки</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Что видите</th><th>Причина</th><th>Что делать</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>Client is missing a mod</code></td>
+              <td>Не догрузился один из паков Workshop</td>
+              <td>Проверить подписки, дождаться загрузки, перезайти</td>
+            </tr>
+            <tr>
+              <td><code>Connection with host has been lost</code></td>
+              <td>Обрыв связи или перегрузка при загрузке</td>
+              <td>Повторить вход через минуту</td>
+            </tr>
+            <tr>
+              <td>Сервер не найден в списке</td>
+              <td>Фильтры браузера или кэш</td>
+              <td>Добавить по адресу напрямую, обновить список</td>
+            </tr>
+            <tr>
+              <td>Выкинуло сразу после входа</td>
+              <td>Несовпадение версии мода с сервером</td>
+              <td>Обновить моды до последней версии</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>Its Your STALKER PvE</strong>
+      <p>Фанатский проект. Не связан с GSC Game World и Bohemia Interactive.</p>
+    </div>
+    <div class="footer-links">
+      <a href="rules.html">Правила</a>
+      <a href="faq.html">Вопросы</a>
+      <a href="#" data-placeholder="discord">Discord</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
