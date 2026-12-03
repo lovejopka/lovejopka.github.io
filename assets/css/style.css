@@ -663,7 +663,7 @@ details p { margin: 12px 0 0; color: var(--text-dim); }
 
 .hero .wrap {
   position: relative;
-  z-index: 2;
+  z-index: 3;
 }
 
 .hero-fx {
@@ -673,44 +673,92 @@ details p { margin: 12px 0 0; color: var(--text-dim); }
   height: 100%;
   z-index: 1;
   pointer-events: none;
-  opacity: 0.85;
+  opacity: 0.55;
 }
 
-/* тёплое свечение со стороны станции */
+/* слабое свечение со стороны станции — фоновое, не спорит с обложкой */
 .hero::after {
   content: "";
   position: absolute;
-  right: -10%;
-  top: -20%;
-  width: 70%;
-  height: 120%;
+  right: -8%;
+  top: -15%;
+  width: 58%;
+  height: 110%;
   z-index: 0;
   pointer-events: none;
-  background: radial-gradient(closest-side, rgba(226, 120, 40, 0.16), rgba(226, 120, 40, 0) 70%);
-  animation: hero-flicker 7s ease-in-out infinite;
-}
-
-/* радиационный туман у нижней кромки */
-.hero::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 45%;
-  z-index: 0;
-  pointer-events: none;
-  background: linear-gradient(180deg, rgba(96, 128, 68, 0) 0%, rgba(96, 128, 68, 0.10) 70%, rgba(96, 128, 68, 0.16) 100%);
+  background: radial-gradient(closest-side, rgba(220, 116, 38, 0.10), rgba(220, 116, 38, 0) 72%);
+  animation: hero-flicker 9s ease-in-out infinite;
 }
 
 @keyframes hero-flicker {
-  0%, 100% { opacity: 0.75; }
-  35% { opacity: 1; }
-  50% { opacity: 0.6; }
-  72% { opacity: 0.95; }
+  0%, 100% { opacity: 0.7; }
+  40% { opacity: 0.95; }
+  60% { opacity: 0.6; }
+  80% { opacity: 0.85; }
+}
+
+/* ---------- Свечение артефакта и глаз ---------- */
+
+.hero-glow {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  border-radius: 50%;
+}
+
+.hero-glow--artifact {
+  left: 57.2%;
+  top: 66.5%;
+  width: min(16vw, 205px);
+  height: min(16vw, 205px);
+  transform: translate(-50%, -50%);
+  background: radial-gradient(closest-side,
+      rgba(255, 206, 128, 0.62) 0%,
+      rgba(255, 168, 74, 0.30) 38%,
+      rgba(214, 108, 30, 0.12) 62%,
+      rgba(214, 108, 30, 0) 78%);
+  filter: blur(3px);
+  animation: artifact-glow 4.6s ease-in-out infinite;
+}
+
+.hero-glow--eyes {
+  left: 42.5%;
+  top: 37.5%;
+  width: min(12vw, 150px);
+  height: min(6vw, 66px);
+  transform: translate(-50%, -50%);
+  background: radial-gradient(closest-side,
+      rgba(255, 196, 110, 0.42) 0%,
+      rgba(255, 164, 70, 0.18) 45%,
+      rgba(255, 150, 60, 0) 75%);
+  filter: blur(2px);
+  animation: eyes-glow 6.8s ease-in-out infinite;
+}
+
+@keyframes artifact-glow {
+  0%, 100% { opacity: 0.55; transform: translate(-50%, -50%) scale(0.97); }
+  45% { opacity: 1; transform: translate(-50%, -50%) scale(1.04); }
+  70% { opacity: 0.75; transform: translate(-50%, -50%) scale(1); }
+}
+
+@keyframes eyes-glow {
+  0%, 100% { opacity: 0.35; }
+  30% { opacity: 0.7; }
+  55% { opacity: 0.45; }
+  80% { opacity: 0.6; }
+}
+
+@media (max-width: 720px) {
+  .hero-glow--artifact { width: 22vw; height: 22vw; top: 64%; left: 57%; }
+  .hero-glow--eyes { width: 17vw; height: 9vw; top: 36%; left: 42%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero::after { animation: none; }
+  .hero::after,
+  .hero-glow--artifact,
+  .hero-glow--eyes { animation: none; }
+  .hero-glow--artifact { opacity: 0.7; }
+  .hero-glow--eyes { opacity: 0.5; }
   .hero-fx { display: none; }
 }
