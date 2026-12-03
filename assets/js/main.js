@@ -59,4 +59,39 @@
       setTimeout(function () { el.textContent = old; }, 1600);
     });
   });
+
+  /* Модальное окно покупки */
+  var modal = document.getElementById("buy-modal");
+  var modalTitle = document.getElementById("buy-modal-title");
+
+  if (modal && modalTitle) {
+    var openModal = function (name) {
+      modalTitle.textContent = name || "Товар";
+      modal.classList.add("is-open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      var closeBtn = modal.querySelector(".modal-close");
+      if (closeBtn) { closeBtn.focus(); }
+    };
+
+    var closeModal = function () {
+      modal.classList.remove("is-open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    };
+
+    document.querySelectorAll("[data-buy]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        openModal(btn.getAttribute("data-buy"));
+      });
+    });
+
+    modal.querySelectorAll("[data-modal-close]").forEach(function (el) {
+      el.addEventListener("click", closeModal);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && modal.classList.contains("is-open")) { closeModal(); }
+    });
+  }
 })();

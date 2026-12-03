@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Магазин — Its Your STALKER PvE</title>
+<meta name="description" content="Магазин сервера Its Your STALKER PvE: наборы снаряжения, артефакты, кейсы, валюта и услуги. Покупка через администратора в Discord или Telegram.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0f0c'/%3E%3Cpath d='M6 22 L16 6 L26 22 Z' fill='none' stroke='%23d9a441' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">▲</span>
+      <span class="brand-text">
+        <strong>ITS YOUR STALKER</strong>
+        <small>PvE · Зона отчуждения</small>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Меню" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="join.html">Как зайти</a>
+      <a href="features.html">Возможности</a>
+      <a href="systems.html">Механики</a>
+      <a href="shop.html" class="is-active">Магазин</a>
+      <a href="rules.html">Правила</a>
+      <a href="faq.html">Вопросы</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="banner-strip" aria-hidden="true"></div>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Витрина</p>
+      <h1 class="section-title">Магазин</h1>
+      <p class="section-text">
+        Наборы снаряжения, артефакты, кейсы и услуги для сталкера. Выдача — вручную
+        администратором после оплаты: напишите ему в Discord или Telegram, укажите товар
+        и свой игровой ник.
+      </p>
+
+      <div class="note">
+        <strong>Как это работает.</strong> Нажмите «Купить» — откроется окно с контактами.
+        Администратор подтвердит наличие, согласует оплату и выдаст товар в игре.
+        Предметы не продаются за реальные деньги автоматически: каждая сделка идёт через человека.
+      </div>
+
+      <h2 class="section-title" style="font-size: 20px; margin-top: 40px;">Наборы</h2>
+      <div class="grid grid-3 shop-grid">
+
+        <article class="card product">
+          <span class="product-tag">Для старта</span>
+          <h3>Набор новичка</h3>
+          <p>Базовое снаряжение сталкера: куртка, рюкзак, противогаз, нож, аптечка и запас еды с водой.
+          Чтобы не умереть в первый день.</p>
+          <ul class="product-list">
+            <li>Куртка и штаны</li>
+            <li>Рюкзак и противогаз</li>
+            <li>Нож и аптечка</li>
+            <li>Еда и вода на сутки</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Набор новичка">Купить</button>
+          </div>
+        </article>
+
+        <article class="card product">
+          <span class="product-tag">Популярное</span>
+          <h3>Набор сталкера</h3>
+          <p>Полный комплект для рейда: броня, оружие с патронами, противогаз с фильтрами,
+          медикаменты и рюкзак под хабар.</p>
+          <ul class="product-list">
+            <li>Броня и разгрузка</li>
+            <li>Оружие и патроны</li>
+            <li>Противогаз с фильтрами</li>
+            <li>Медикаменты и ремкомплект</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Набор сталкера">Купить</button>
+          </div>
+        </article>
+
+        <article class="card product">
+          <span class="product-tag">Хабар</span>
+          <h3>Набор артефактов</h3>
+          <p>Три артефакта разных аномалий для поясного контейнера. Состав согласуется
+          с администратором — что есть в наличии на момент покупки.</p>
+          <ul class="product-list">
+            <li>3 артефакта</li>
+            <li>Подбор под ваш стиль игры</li>
+            <li>Контейнер можно докупить</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Набор артефактов">Купить</button>
+          </div>
+        </article>
+
+      </div>
+
+      <h2 class="section-title" style="font-size: 20px; margin-top: 44px;">Кейсы и хранение</h2>
+      <div class="grid grid-3 shop-grid">
+
+        <article class="card product">
+          <span class="product-tag">Контейнер</span>
+          <h3>Персональный кейс</h3>
+          <p>Личный контейнер с большим объёмом: 40, 150 или 300 слотов под вещи.
+          Носится в специальном слоте, при смерти содержимое не теряется.</p>
+          <ul class="product-list">
+            <li>На выбор: 40 / 150 / 300 слотов</li>
+            <li>Отдельный слот экипировки</li>
+            <li>Защита содержимого</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Персональный кейс">Купить</button>
+          </div>
+        </article>
+
+        <article class="card product">
+          <span class="product-tag">База</span>
+          <h3>Личный бункер</h3>
+          <p>Собственное подземное укрытие: место под схроны, пережидание выбросов
+          и хранение запасов вне общего мира.</p>
+          <ul class="product-list">
+            <li>Персональный вход</li>
+            <li>Место под хранение</li>
+            <li>Укрытие от выбросов</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Личный бункер">Купить</button>
+          </div>
+        </article>
+
+        <article class="card product">
+          <span class="product-tag">Лут</span>
+          <h3>Кейс с лутом</h3>
+          <p>Контейнер со случайным содержимым: снаряжение, патроны, медикаменты,
+          иногда артефакт. Содержимое формируется администратором при выдаче.</p>
+          <ul class="product-list">
+            <li>Случайный набор</li>
+            <li>Шанс на артефакт</li>
+            <li>Выдаётся в игре</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Кейс с лутом">Купить</button>
+          </div>
+        </article>
+
+      </div>
+
+      <h2 class="section-title" style="font-size: 20px; margin-top: 44px;">Экономика и услуги</h2>
+      <div class="grid grid-3 shop-grid">
+
+        <article class="card product">
+          <span class="product-tag">Валюта</span>
+          <h3>Пакет рублей</h3>
+          <p>Игровая валюта на закупку снаряжения и расходников у торговцев.
+          Номинал и сумма согласуются с администратором.</p>
+          <ul class="product-list">
+            <li>Пакеты разного объёма</li>
+            <li>Зачисление в игре</li>
+            <li>Работает с торговцами</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Пакет рублей">Купить</button>
+          </div>
+        </article>
+
+        <article class="card product">
+          <span class="product-tag">Снабжение</span>
+          <h3>Медицинский набор</h3>
+          <p>Препараты, перевязочные материалы и средства от радиации. Помогает пережить
+          тяжёлые выбросы и лаборатории.</p>
+          <ul class="product-list">
+            <li>Аптечки и бинты</li>
+            <li>Антирад и препараты</li>
+            <li>Стимуляторы</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Медицинский набор">Купить</button>
+          </div>
+        </article>
+
+        <article class="card product">
+          <span class="product-tag">Транспорт</span>
+          <h3>Транспорт для рейдов</h3>
+          <p>Техника для дальних рейдов по Зоне. Конкретная модель и состояние согласуются
+          с администратором — зависит от наличия на сервере.</p>
+          <ul class="product-list">
+            <li>Подбор модели</li>
+            <li>Заправка включена</li>
+            <li>Выдача в игре</li>
+          </ul>
+          <div class="product-footer">
+            <span class="product-price">Цена по запросу</span>
+            <button class="btn btn-primary" data-buy="Транспорт для рейдов">Купить</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="note" style="border-left-color: var(--accent-2);">
+        <strong>Оплата.</strong> Способы оплаты, стоимость и наличие уточняются у администратора:
+        цены и состав набора могут отличаться от описанного, потому что зависят от текущего
+        состояния экономики сервера. Мы не продаём игровое преимущество в PvP — сервер PvE.
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section-cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Готовы к покупке?</h2>
+        <p>Напишите администратору — он подтвердит наличие и выдаст товар в игре.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="https://discord.gg/bG6bmyY3f" target="_blank" rel="noopener">Discord</a>
+        <a class="btn btn-ghost" href="https://t.me/stasmikhailow" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>Its Your STALKER PvE</strong>
+      <p>Фанатский проект. Не связан с GSC Game World и Bohemia Interactive.</p>
+    </div>
+    <div class="footer-links">
+      <a href="rules.html">Правила</a>
+      <a href="faq.html">Вопросы</a>
+      <a href="https://discord.gg/bG6bmyY3f" target="_blank" rel="noopener">Discord</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Окно покупки -->
+<div class="modal" id="buy-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="buy-modal-title">
+  <div class="modal-backdrop" data-modal-close></div>
+  <div class="modal-box" role="document">
+    <button class="modal-close" type="button" aria-label="Закрыть" data-modal-close>×</button>
+    <p class="modal-eyebrow">Товар</p>
+    <h2 class="modal-title" id="buy-modal-title">Наименование</h2>
+    <p class="modal-text">
+      Для покупки обратитесь к администратору в Discord или в личные сообщения
+      в Telegram <strong>@stasmikhailow</strong>.
+    </p>
+    <p class="modal-hint">
+      Укажите название товара и свой игровой ник — администратор подтвердит наличие,
+      согласует оплату и выдаст предмет в игре.
+    </p>
+    <div class="modal-actions">
+      <a class="btn btn-primary" href="https://discord.gg/bG6bmyY3f" target="_blank" rel="noopener">Написать в Discord</a>
+      <a class="btn btn-ghost" href="https://t.me/stasmikhailow" target="_blank" rel="noopener">Написать в Telegram</a>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

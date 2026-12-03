@@ -507,3 +507,149 @@ details p { margin: 12px 0 0; color: var(--text-dim); }
 @media (max-width: 720px) {
   .banner-strip { height: 130px; background-position: center 24%; }
 }
+
+/* ---------- Магазин ---------- */
+
+.shop-grid { align-items: stretch; }
+
+.product {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-top: 34px;
+}
+
+.product-tag {
+  position: absolute;
+  top: 14px;
+  left: 24px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent-2);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.product h3 { margin: 6px 0 10px; }
+
+.product-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+.product-list li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 6px;
+}
+
+.product-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--accent-2);
+}
+
+.product-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.product-price {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+}
+
+.cta-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* ---------- Модальное окно ---------- */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal.is-open { display: flex; }
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 7, 4, 0.78);
+  backdrop-filter: blur(3px);
+}
+
+.modal-box {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  background: var(--bg-3);
+  border: 1px solid var(--accent-2);
+  border-radius: var(--radius);
+  padding: 30px 28px 26px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  color: var(--text-dim);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.modal-close:hover { color: var(--accent); }
+
+.modal-eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+
+.modal-title {
+  margin: 0 0 14px;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.modal-text { margin: 0 0 12px; color: var(--text); }
+.modal-text strong { color: var(--accent); }
+
+.modal-hint {
+  margin: 0 0 22px;
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+.modal-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+@media (max-width: 720px) {
+  .modal-box { padding: 26px 20px 22px; }
+  .modal-actions .btn { flex: 1 1 100%; }
+  .product-footer .btn { flex: 1 1 100%; }
+}
