@@ -47,11 +47,11 @@ site/
 
 ## Публикация на GitHub Pages
 
-1. Создать репозиторий, например `stalker-site`.
+1. Создать репозиторий, `lovejopka.github.io`.
 2. Загрузить туда **содержимое** папки `site` (чтобы `index.html` лежал в корне репозитория).
 3. В репозитории: `Settings` → `Pages` → `Source: Deploy from a branch` →
    ветка `main`, папка `/ (root)` → `Save`.
-4. Через минуту сайт откроется по адресу `https://<логин>.github.io/stalker-site/`.
+4. Через минуту сайт откроется по адресу `https://lovejopka.github.io/`.
 
 Команды для загрузки:
 
@@ -61,7 +61,7 @@ git init
 git add .
 git commit -m "Сайт сервера"
 git branch -M main
-git remote add origin https://github.com/<логин>/stalker-site.git
+git remote add origin https://github.com/lovejopka/lovejopka.github.io.git
 git push -u origin main
 ```
 
