@@ -539,7 +539,7 @@ details p { margin: 12px 0 0; color: var(--text-dim); }
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 485 / 439;
+  aspect-ratio: 1 / 1;
   object-fit: contain;
   background: #090b09;
   border: 1px solid var(--line);
