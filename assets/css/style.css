@@ -445,6 +445,61 @@ details p { margin: 12px 0 0; color: var(--text-dim); }
 .footer-links a { color: var(--text-dim); }
 .footer-links a:hover { color: var(--accent); }
 
+/* ---------- Голосование за сервер ---------- */
+
+.vote-section { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+.vote-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.vote-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 24px;
+  color: var(--text);
+  background: var(--bg-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: border-color 0.15s, background 0.15s, transform 0.15s;
+}
+
+.vote-card:hover {
+  color: var(--text);
+  text-decoration: none;
+  background: #1c2118;
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.vote-card__mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(217, 164, 65, 0.35);
+  border-radius: 8px;
+  background: rgba(217, 164, 65, 0.08);
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+
+.vote-card__body { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
+.vote-card__body strong { font-family: var(--mono); font-size: 16px; letter-spacing: 0.05em; }
+.vote-card__body small { color: var(--text-dim); font-size: 13px; }
+.vote-card__arrow { flex: 0 0 auto; color: var(--accent); font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; white-space: nowrap; }
+
+@media (max-width: 720px) {
+  .vote-grid { grid-template-columns: 1fr; }
+  .vote-card { padding: 18px; gap: 14px; }
+}
+
 /* ---------- Адаптив ---------- */
 
 @media (max-width: 900px) {
